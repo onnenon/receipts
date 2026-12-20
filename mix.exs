@@ -42,7 +42,7 @@ defmodule Receipts.MixProject do
     [
       {:usage_rules, "~> 1.0", only: [:dev]},
       {:dotenvy, "~> 1.0"},
-      {:ash_ai, "~> 0.6"},
+      {:ash_ai, "~> 1.5"},
       {:live_debugger, "~> 1.0", only: [:dev]},
       {:oban_web, "~> 2.0"},
       {:ash_oban, "~> 0.8"},
